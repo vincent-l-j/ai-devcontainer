@@ -61,3 +61,6 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 USER $USERNAME
 
 ENV EDITOR=vim
+
+# install foundry
+RUN curl -L https://foundry.paradigm.xyz | bash
